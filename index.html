@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#007bff">
+    <title>YouTube ID to MP3 iframe</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrap" role="application">
+        <header>
+            <div class="logo" aria-hidden="true">YT</div>
+            <div>
+                <h1>Convert YouTube to MP3</h1>
+                <p>Paste a YouTube link and load the MP3</p>
+            </div>
+        </header>
+
+        <div class="inner">
+            <form id="ytForm" novalidate>
+                <label for="ytUrl">YouTube URL</label>
+                <input id="ytUrl" type="url" inputmode="url" autocomplete="url" placeholder="https://www.youtube.com/watch?v=VIDEO_ID or https://youtu.be/VIDEO_ID" required aria-label="YouTube URL" />
+                <button type="submit" aria-label="Load MP3">Load MP3</button>
+            </form>
+
+            <div class="hint">Accepted: youtube.com/watch?v=, youtu.be/, youtube.com/embed/, youtube.com/shorts/</div>
+            <div id="message" role="status" class="error" aria-live="polite"></div>
+
+            <div id="players" class="players" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+        
+</body>
+</html>
